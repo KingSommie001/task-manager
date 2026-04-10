@@ -9,9 +9,9 @@ while True:
 
     if user_action.startswith('add'):
         try:
-            todo = user_action[4:]
+            todo = user_action[4:] + '\n'
             todos = get_todos()
-            todos.append(todo + '\n')
+            todos.append(todo)
             edit_todos(todos)
 
         except FileNotFoundError:
@@ -26,7 +26,7 @@ while True:
 
             new_todos = [item.strip("\n") for item in todos]
             for i, j in enumerate(new_todos):
-                print(i+1, j)
+                print(i+1,'.', j)
 
         except FileNotFoundError:
             print("You do not have a todo list yet; Create one with 'add'.")

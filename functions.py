@@ -16,4 +16,8 @@ def edit_todos(todos_arg, filepath=FILEPATH):
 
 print("I am outside the conditional")
 if __name__ == "__main__":
+    #this checks to see the nme of the file calling the function.
     print("hello from functions")
+
+# The above code is used to prevent the code in the loop from
+# showing up in the main.py or whatever module that cals functions.py
