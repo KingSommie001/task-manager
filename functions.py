@@ -20,4 +20,4 @@ if __name__ == "__main__":
     print("hello from functions")
 
 # The above code is used to prevent the code in the loop from
-# showing up in the main.py or whatever module that cals functions.py
+# showing up in the cli.py or whatever module that cals functions.py
